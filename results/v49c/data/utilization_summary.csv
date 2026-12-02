@@ -1,0 +1,6 @@
+resource,used,available,utilization_percent
+CLB_LUTs,191940,1728000,11.11
+CLB_registers,131183,3456000,3.80
+BRAM_tiles,1575,2688,58.59
+URAM,0,1280,0.00
+DSP,0,12288,0.00

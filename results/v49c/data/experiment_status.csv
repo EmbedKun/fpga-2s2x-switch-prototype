@@ -1,0 +1,8 @@
+date,stage,status,evidence,result
+2026-11-28,implementation_timing,pass,timing report,WNS +0.047 ns; WHS +0.008 ns; all timing constraints met
+2026-11-28,bitstream_integrity,pass,local and remote SHA-256,3EB56B1C395DA5B5645214AD7AC459C7047286BB79FA0B4873FEED4AB330F567
+2026-11-28,fpga_programming,pass,program_v49c_20261128.log,xcvu29p_0 startup status HIGH
+2026-11-28,external_links,pass,02_port_status_final.json,P9-P12 all link up at 10 Gbps full
+2026-11-28,rtl_extreme_4x10g,pass,fresh_extreme_simulation_20261128.log,16384/16384 frames; 39.870376 to 39.849467 Gb/s; no external or monitor drops
+2026-11-25,prior_hardware_full_rate,partial,instance1106-1109 raw statistics,36.507248 to 36.466165 Gb/s; 16374907/16400000 frames
+2026-11-28,fresh_hardware_load,blocked,license_status.json,ALPS rejected testcase start because trial license expired on 2026-11-27; no traffic generated

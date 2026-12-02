@@ -1,0 +1,4 @@
+﻿evidence_class,test_date,input_l1_gbps,output_l1_gbps,rate_retention_percent,frames_sent,frames_returned,frame_retention_percent,missing_frames,verdict
+rtl_simulation,2026-11-28,39.870376,39.849467,99.947558,16384,16384,100.0,0,pass_4x10g_functional_and_throughput
+prior_valid_hardware,2026-11-25,36.507247616,36.466164559999996,99.88746602747999,16400000,16374907,99.84699390243902,25093,near_line_rate_but_not_strictly_lossless
+fresh_hardware_revalidation,2026-11-28,n.a.,n.a.,n.a.,0,0,n.a.,n.a.,not_executed_alps_trial_license_expired_2026_11_27

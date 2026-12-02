@@ -1,0 +1,17 @@
+﻿test_date,metric,value,unit
+2026-11-28,external_input_l1,39.870376,Gb/s
+2026-11-28,final_output_l1,39.849467,Gb/s
+2026-11-28,throughput_retention,99.947558,percent
+2026-11-28,output_payload_rate,39.331269,Gb/s
+2026-11-28,frames_sent,16384.0,frames
+2026-11-28,frames_returned,16384.0,frames
+2026-11-28,cycles,490067.0,cycles
+2026-11-28,testbench_stall_events,1217452.0,events
+2026-11-28,external_rx_drops,0.0,frames
+2026-11-28,line_monitor_drops,0.0,frames
+2026-11-28,s_credit_stalls,0.0,events
+2026-11-28,x_credit_stalls,0.0,events
+2026-11-28,dut_ingress_stalls,0.0,events
+2026-11-28,x0_highwater_64b_cells,144.0,64B cells
+2026-11-28,x1_highwater_64b_cells,144.0,64B cells
+2026-11-28,fresh_pass,1.0,boolean

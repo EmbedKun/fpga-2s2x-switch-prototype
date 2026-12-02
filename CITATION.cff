@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this FPGA prototype, please cite this repository."
+title: "FPGA 2S+2X Switch Prototype"
+type: software
+authors:
+  - name: EmbedKun
+year: 2026
+url: "https://github.com/EmbedKun/fpga-2s2x-switch-prototype"
+repository-code: "https://github.com/EmbedKun/fpga-2s2x-switch-prototype"
+license: MIT

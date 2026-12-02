@@ -1,0 +1,41 @@
+# Vivado projects and generated products
+.Xil/
+*.cache/
+*.runs/
+*.gen/
+*.srcs/
+*.sim/
+*.ip_user_files/
+xsim.dir/
+build*/
+ip_single_board/
+ip_speedup25g/
+ip_fifo_compat/
+ip_fifo25_compat/
+
+# Generated FPGA artifacts
+*.bit
+*.bin
+*.dcp
+*.ltx
+*.xci
+*.wdb
+*.pb
+*.jou
+*.log
+webtalk*
+usage_statistics_webtalk.*
+
+# Locally generated proprietary Xilinx example RTL
+third_party/xilinx/*.v
+
+# Python/editor state
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

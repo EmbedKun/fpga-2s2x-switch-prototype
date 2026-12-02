@@ -189,4 +189,3 @@ by this license and must be obtained separately under their own terms. See
 
 If this prototype helps your research, cite the repository metadata in
 [`CITATION.cff`](CITATION.cff).
-

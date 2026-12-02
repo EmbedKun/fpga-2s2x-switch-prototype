@@ -1,0 +1,5 @@
+﻿test_date,evidence_class,port,instance_id,frame_size_bytes,tx_rate_l1_gbps,rx_rate_l1_gbps,rate_retention_percent,tx_frames,rx_frames,missing_frames,frame_retention_percent,crc_error_delta,rx_error_delta,driver_drop_delta,hardware_drop_delta,network_drop_delta,method
+2026-11-25,prior_valid_hardware,P9,1106,1514,9.127008768,9.114913936,99.86748306802987,4100000,4093393,6607,99.83885365853658,0,0,0,0,0,median of complete 1-s L1 rate samples 1-5; frame counters use end-start delta
+2026-11-25,prior_valid_hardware,P10,1107,1514,9.127796223999999,9.113622015999999,99.84471379890437,4100000,4093703,6297,99.84641463414634,0,0,0,0,0,median of complete 1-s L1 rate samples 1-5; frame counters use end-start delta
+2026-11-25,prior_valid_hardware,P11,1108,1514,9.126221312,9.111456512,99.8382156262134,4100000,4093028,6972,99.8299512195122,0,0,0,0,0,median of complete 1-s L1 rate samples 1-5; frame counters use end-start delta
+2026-11-25,prior_valid_hardware,P12,1109,1514,9.126221312,9.126172096,99.99946071875405,4100000,4094783,5217,99.87275609756098,0,0,0,0,0,median of complete 1-s L1 rate samples 1-5; frame counters use end-start delta
